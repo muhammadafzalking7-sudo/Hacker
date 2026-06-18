@@ -1,0 +1,54 @@
+--- Device Info ---
+IP: ::1
+UserAgent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Language: en-US
+Res: 1600x900
+Battery: 0%
+Platform: Win32
+-------------------
+User Action: hidden at 3:57:38 PM
+--- Device Info ---
+IP: ::1
+UserAgent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36
+Language: en-PK
+Res: 385x854
+Battery: 78%
+Platform: Linux armv81
+-------------------
+User Action: hidden at 3:58:49 PM
+--- Device Info ---
+IP: ::1
+UserAgent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36
+Language: en-GB
+Res: 480x1067
+Battery: 74%
+Platform: Linux armv81
+-------------------
+User Action: hidden at 4:01:30 PM
+--- Device Info ---
+IP: ::1
+UserAgent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36
+Language: en-GB
+Res: 480x1067
+Battery: 73%
+Platform: Linux armv81
+-------------------
+User Action: hidden at 4:03:03 PM
+--- Device Info ---
+IP: ::1
+UserAgent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36
+Language: en-GB
+Res: 480x1067
+Battery: 74%
+Platform: Linux armv81
+-------------------
+User Action: hidden at 4:05:39 PM
+--- Device Info ---
+IP: ::1
+UserAgent: Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Mobile Safari/537.36
+Language: en-GB
+Res: 480x1067
+Battery: 79%
+Platform: Linux armv81
+-------------------
+User Action: hidden at 4:09:02 PM
